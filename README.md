@@ -255,10 +255,10 @@ It showcases my featured projects, technical stack, and real-world development e
 <table align="center" cellspacing="12">
   <tr>
     <td width="60%">
-      <img src="https://github-readme-stats-woad-eight-25.vercel.app/api?username=shivanshchandra&show_icons=true&theme=tokyonight&bg_color=000000&title_color=58a6ff&text_color=ffffff&icon_color=58a6ff&hide_border=true&border_radius=15" width="100%" />
+      <img src="https://github-readme-stats.vercel.app/api?username=shivanshchandra&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="100%" />
     </td>
     <td width="40%">
-      <img src="https://github-readme-stats-woad-eight-25.vercel.app/api/top-langs/?username=shivanshchandra&layout=compact&theme=tokyonight&bg_color=000000&title_color=58a6ff&text_color=ffffff&hide_border=true&border_radius=15" width="100%" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshchandra&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" />
     </td>
   </tr>
 </table>
@@ -266,14 +266,25 @@ It showcases my featured projects, technical stack, and real-world development e
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=shivanshchandra&theme=tokyonight&background=000000&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&hide_border=true&border_radius=15" width="65%" />
+  <img src="https://streak-stats.demolab.com/?user=shivanshchandra&theme=tokyonight&hide_border=true" width="65%" />
 </div>
 
 ---
 
 ## 📈 Contribution Graph
 
-[![Shivansh's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=shivanshchandra&theme=tokyo-night&bg_color=000000&color=58a6ff&line=58a6ff&point=ffffff&hide_border=true)](https://github.com/shivanshchandra)
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivanshchandra&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</div>
+
+---
+
+## 📅 GitHub Contribution Calendar
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/58a6ff/shivanshchandra" alt="GitHub Contribution Calendar" width="100%" />
+</div>
+
 
 ---
 
