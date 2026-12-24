@@ -250,7 +250,6 @@ It showcases my featured projects, technical stack, and real-world development e
 
 ---
 
-
 ## 📊 GitHub Stats
 
 <table align="center" cellspacing="12">
@@ -266,11 +265,9 @@ It showcases my featured projects, technical stack, and real-world development e
 
 <br/>
 
-
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=shivanshchandra&theme=dark&background=000000&ring=39d353&fire=39d353&currStreakLabel=39d353&sideLabels=39d353&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&hide_border=true&border_radius=15" width="65%" />
+  <img src="https://streak-stats.demolab.com?user=shivanshchandra&theme=tokyonight&background=000000&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&hide_border=true&border_radius=15" width="65%" />
 </div>
-
 
 
 ---
