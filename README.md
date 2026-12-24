@@ -266,9 +266,11 @@ It showcases my featured projects, technical stack, and real-world development e
 
 <br/>
 
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=shivanshchandra&theme=tokyonight&background=000000&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&hide_border=true&border_radius=15" width="65%" />
+  <img src="https://streak-stats.demolab.com/?user=shivanshchandra&theme=dark&background=000000&ring=39d353&fire=39d353&currStreakLabel=39d353&sideLabels=39d353&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&hide_border=true&border_radius=15" width="65%" />
 </div>
+
 
 
 ---
@@ -277,8 +279,11 @@ It showcases my featured projects, technical stack, and real-world development e
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivanshchandra&bg_color=000000&color=39d353&line=39d353&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shivanshchandra&bg_color=000000&color=39d353&line=39d353&point=ffffff&area=true&hide_border=true" width="100%" />
 </div>
+
+---
+
 
 ---
 
